@@ -42,7 +42,7 @@ Fullstack weather forecasting application with GPS support.
 ---
 
 ### 📊 GitHub Stats
-![stats](https://github-readme-stats.vercel.app/api?username=nguyentu118&show_icons=true)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=nguyentu118&show_icons=true&theme=tokyonight)
 
 ---
 
